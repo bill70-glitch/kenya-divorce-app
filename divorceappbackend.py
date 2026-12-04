@@ -145,8 +145,7 @@ app.add_middleware(
 # --- Web Frontend Route ---
 @app.get("/", response_class=HTMLResponse)
 def home(request: Request):
-    return templates.TemplateResponse("index.html", {"request": request})
-
+return templates.TemplateResponse(request=request, name="index.html")
 # --- API Endpoints ---
 @app.post("/users/", status_code=status.HTTP_201_CREATED)
 def register_user(user: UserCreate):
