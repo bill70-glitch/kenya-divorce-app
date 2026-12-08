@@ -3,3 +3,5 @@ uvicorn
 jinja2
 requests
 pydantic
+sqlalchemy
+psycopg2-binary
